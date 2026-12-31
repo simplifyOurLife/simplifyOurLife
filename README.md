@@ -1,7 +1,3 @@
-<p align="center">
-  <a href="https://simplifyourlife.github.io/cc-remote-station/"><img src="https://raw.githubusercontent.com/simplifyOurLife/cc-remote-station/main/.github/assets/hero.svg" width="100%" alt="云端的机器人伸爪子改本地的代码文件，再去终端跑测试"></a>
-</p>
-
 ## Hi, I'm qiyifeng 👋
 
 Java 后端开发者，业余做一些**让 AI 编程助手真正能动手干活**的工具。
